@@ -17,11 +17,11 @@ Sou QA Engineer / QA Analyst e programador. Atualmente, estou estudando desenvol
 </div>
 
 ### Projetos e estudos (2026)
-
+<!--
 - **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
 - **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
 - **Estudos de desenvolvimento web e automação de testes** — exercícios e projetos práticos. [Ver repositório](LINK_DO_REPOSITORIO)
-
+-->
 ### Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitalo-p-araujo)
@@ -39,11 +39,13 @@ I’m a QA Engineer / QA Analyst and programmer. I’m currently studying web de
 Python · C# · Selenium · Playwright · Cypress · JavaScript · TypeScript
 
 ### Projects and learning (2026)
-
+<!--
 - **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
 - **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
 - **Web development and test automation studies** — exercises and hands-on projects. [View repository](REPOSITORY_LINK)
-
+-->
 ### Links
 
-[LinkedIn](https://www.linkedin.com/in/hitalo-p-araujo) · [Instagram](INSTAGRAM_LINK) · [Codewars](CODEWARS_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitalo-p-araujo)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](LINK_DO_INSTAGRAM)
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](LINK_DO_CODEWARS)
