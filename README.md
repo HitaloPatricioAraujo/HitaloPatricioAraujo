@@ -35,8 +35,15 @@ Sou QA Engineer / QA Analyst e programador. Atualmente, estou estudando desenvol
 I’m a QA Engineer / QA Analyst and programmer. I’m currently studying web development and test automation.
 
 ### Technologies
-
-Python · C# · Selenium · Playwright · Cypress · JavaScript · TypeScript
+<div>
+  <img align="center" alt="Python" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
+  <img align="center" alt="C#" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg">
+  <img align="center" alt="Selenium" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg">
+  <img align="center" alt="Playwright" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg">
+  <img align="center" alt="Cypress" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-plain.svg">
+  <img align="center" alt="JavaScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="TypeScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg">
+</div>
 
 ### Projects and learning (2026)
 <!--
