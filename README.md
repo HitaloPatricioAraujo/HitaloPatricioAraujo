@@ -17,10 +17,8 @@ Sou QA Engineer / QA Analyst e programador. Sempre em busca de aprimorar meus co
 </div>
 
 ### Projetos e estudos
-<!--
-- **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
-- **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
-- **Estudos de desenvolvimento web e automação de testes** — exercícios e projetos práticos. [Ver repositório](LINK_DO_REPOSITORIO)
+- **[API-TEST-RESFULBOOKER]** — [Teste automatizado de 3 end-points da Api publica Restfulbooker]. [View repository](https://github.com/HitaloPatricioAraujo/ApiTest-RestfulBooker)
+<!-- - **Estudos de desenvolvimento web e automação de testes** — exercícios e projetos práticos. [Ver repositório](LINK_DO_REPOSITORIO)
 -->
 ### Links
 
@@ -46,11 +44,9 @@ I’m a QA Engineer / QA Analyst and programmer. Always trying to deepen my know
 </div>
 
 ### Projects and learning
-<!--
-- **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
-- **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
-- **Web development and test automation studies** — exercises and hands-on projects. [View repository](REPOSITORY_LINK)
--->
+
+- **[API-TEST-RESFULBOOKER]** — [Test Automation of 3 end-points of the public Api Restfulbooker]. [View repository](https://github.com/HitaloPatricioAraujo/ApiTest-RestfulBooker)
+<!-- - **Web development and test automation studies** — exercises and hands-on projects. [View repository](REPOSITORY_LINK) -->
 ### Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitalo-p-araujo)
