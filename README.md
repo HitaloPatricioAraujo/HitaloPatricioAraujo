@@ -2,7 +2,7 @@
 
 ## Português
 
-Sou QA Engineer / QA Analyst e programador. Atualmente, estou estudando desenvolvimento web e automação de testes.
+Sou QA Engineer / QA Analyst e programador. Sempre em busca de aprimorar meus conhecimentos .
 
 ### Tecnologias
 
@@ -16,7 +16,7 @@ Sou QA Engineer / QA Analyst e programador. Atualmente, estou estudando desenvol
   <img align="center" alt="TypeScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg">
 </div>
 
-### Projetos e estudos (2026)
+### Projetos e estudos
 <!--
 - **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
 - **[Nome do projeto]** — [descrição breve do projeto]. [Ver repositório](LINK_DO_REPOSITORIO)
@@ -32,7 +32,7 @@ Sou QA Engineer / QA Analyst e programador. Atualmente, estou estudando desenvol
 
 ## English
 
-I’m a QA Engineer / QA Analyst and programmer. I’m currently studying web development and test automation.
+I’m a QA Engineer / QA Analyst and programmer. Always trying to deepen my knowledge and finding more challenges along the way.
 
 ### Technologies
 <div>
@@ -45,7 +45,7 @@ I’m a QA Engineer / QA Analyst and programmer. I’m currently studying web de
   <img align="center" alt="TypeScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg">
 </div>
 
-### Projects and learning (2026)
+### Projects and learning
 <!--
 - **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
 - **[Project name]** — [brief project description]. [View repository](REPOSITORY_LINK)
